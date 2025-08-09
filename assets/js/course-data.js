@@ -13,7 +13,16 @@ const courses = [
     category: "Accounting and Finance",
     description:
       "Our Accounting and Finance program enable students with essential skills in financial reporting, budgeting, auditing, and investment analysis. The curriculum blends  theory with practical applications to prepare graduates for real-world business challenges. Students gain hands-on experience with industry-standard software and financial tools. With a focus on ethics and global financial practices, this program opens doors to careers in corporate finance, banking, and public accounting. ",
-      duration: "4 Years",
+    duration: "4 Years",
+    degree: "B.Sc. Degree",
+    mode: "Regular",
+  },
+  {
+    title: "GSIR",
+    category: "Global Studies and International Relations",
+    description:
+      "The Global Studies and International Relations program is a four-year interdisciplinary bachelor’s degree that equips students with the knowledge and skills to analyze global conflicts, cooperation, and issues involving diverse actors. It combines courses from related fields to build expertise in international relations, law, politics, peace and conflict studies, diplomacy, political economy, gender, communication, and journalism. Graduates can pursue advanced studies or careers in government agencies, intergovernmental bodies (e.g., AU, UN, IGAD), NGOs, multinational organizations, businesses, civil society, and research institutions.",
+    duration: "4 Years",
     degree: "B.Sc. Degree",
     mode: "Regular",
   },
@@ -52,6 +61,15 @@ const courses = [
     duration: "2 Years",
     degree: "M.Sc. Degree",
     mode: "Full-Time",
+  },
+  {
+    title: "GSIR",
+    category: "Global Studies and International Relations",
+    description:
+      "The Global Studies and International Relations Department at New Generation University College offers a Master's program aimed at meeting Ethiopia’s and the region’s need for skilled professionals. The program equips students with knowledge and tools to understand and address global issues, shaping policy and practice for government, NGOs, and international organizations. Graduates have found roles in Ethiopia, neighboring countries, and global institutions, with some continuing studies at Addis Ababa University and abroad. Seven batches have graduated successfully so far.",
+    duration: "2 Years",
+    degree: "M.Sc. Degree",
+    mode: "Regular",
   },
   {
     title: "Logistics",
